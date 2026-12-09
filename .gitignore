@@ -1,0 +1,11 @@
+# Unfinished writes from the build tool
+*.part
+*.tmp
+
+# Check reports (keep pmtiles_inventory.csv - the build tool needs it)
+*REPORT*.csv
+report*.csv
+
+# Windows clutter
+Thumbs.db
+desktop.ini

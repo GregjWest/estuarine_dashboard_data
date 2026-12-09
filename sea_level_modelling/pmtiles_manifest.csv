@@ -1,0 +1,3 @@
+pmtiles,format,max_mb,source_folder,source_tiles,source_newest,tiles_written,blank_skipped,unique_tiles,parts,min_zoom,max_zoom,bytes,built
+S0.pmtiles,webp,95,S0,27321,1689031502,27321,0,27314,1,8,16,20564672,2026-12-09T10:13:10
+S1.pmtiles,webp,95,S1,30226,1689031528,30226,0,30219,1,8,16,21744804,2026-12-09T10:15:47

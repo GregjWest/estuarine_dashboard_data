@@ -1,0 +1,2 @@
+pmtiles,layer,estuary,year,features,data_hash,style_hash,settings_hash,format,min_zoom,max_zoom,tiles_written,unique_tiles,bytes,parts,west,south,east,north,seconds,built
+latest_macrophytes.pmtiles,Estuarine_Macrophytes__NSW_Estuarine_Macrophytes_Latest_Mapping,,,194193,f54a34dcdc79239b,49c819c873d9bddb,6ded27d6bca35f88,webp,8,17,42660,42360,143800341,2,149.849179,-37.470412,153.619774,-28.168444,669,2026-12-09T11:15:02
