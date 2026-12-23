@@ -1,23 +1,23 @@
 est_code,estuary,t1,t2,status,message,change_features,class_files,fgb_features,vertices_before,vertices,max_class_vertices,largest_class,tolerance_m,method,area_change_ha,area_published_ha,max_transition_diff_ha,bytes,settings,publish,source,seconds,built
-B,Arrawarra_Creek,2005,2011,done,,160,6,8,6175,4067,2156,new_mangrove,0.5,shared-boundary,1.836,1.832,0.002,79856,aaa8db078c,a8108030b0,analysis,2,2026-12-22T13:40:21
-M,Botany_Bay,2008,2019,done,,2979,10,16,450471,191773,66292,saltmarsh_to_mangrove,0.5,shared-boundary,83.394,83.397,0.01,3154008,aaa8db078c,a8108030b0,analysis,900,2026-12-22T16:20:48
-U,Clarence_River,2010,2024,done,,13375,10,15,2271968,800386,272652,new_mangrove,0.5,shared-boundary (over budget),377.747,377.69,0.022,13103744,aaa8db078c,a8108030b0,analysis,1140,2026-12-22T17:02:16
-S,Clyde_River,2012,2023,done,,1775,10,15,358796,145502,64897,new_mangrove,0.5,shared-boundary,91.85,91.847,0.002,2387032,aaa8db078c,a8108030b0,analysis,257,2026-12-22T16:43:13
-A,Cudgera_Creek,2003,2022,done,,609,6,9,100231,36643,19906,new_mangrove,0.5,shared-boundary,15.22,15.219,0.001,610560,aaa8db078c,a8108030b0,analysis,11,2026-12-22T13:40:18
-R,Cullendulla_Creek,2012,2023,done,,292,8,11,59406,24236,11228,saltmarsh_to_mangrove,0.5,shared-boundary,14.58,14.58,0.001,409656,aaa8db078c,a8108030b0,analysis,82,2026-12-22T16:38:56
-N,Georges_River,2008,2019,done,,2508,7,13,312011,125341,53768,new_mangrove,0.5,shared-boundary,41.08,41.076,0.009,2071184,aaa8db078c,a8108030b0,analysis,181,2026-12-22T16:23:49
-F,Hastings_River,2011,2021,done,,6917,10,15,1004488,387811,119357,mangrove_lost,0.5,shared-boundary,188.55,188.517,0.017,6367560,aaa8db078c,a8108030b0,analysis,803,2026-12-22T14:06:44
-L,Hawkesbury_River,2005,2023,done,,11593,9,12,1872264,727290,298432,new_mangrove,0.5,shared-boundary (over budget),329.449,329.437,0.015,11887920,aaa8db078c,a8108030b0,analysis,672,2026-12-22T16:05:48
-C,Hearns_Lake,2004,2011,done,,143,6,8,6190,4019,1310,saltmarsh_lost,0.5,shared-boundary,1.668,1.668,0.0,78728,aaa8db078c,a8108030b0,analysis,2,2026-12-22T13:40:23
-J,Hunter_River,2006,2022,done,,8588,6,9,2287669,418539,110786,new_mangrove,1.0,shared-boundary,674.138,673.927,0.119,6889904,aaa8db078c,a8108030b0,analysis,2170,2026-12-22T15:20:30
-H,Karuah_River,2004,2017,done,,6875,10,15,864032,567889,116327,new_mangrove,0.5,shared-boundary,394.752,394.742,0.015,9247984,aaa8db078c,a8108030b0,analysis,179,2026-12-22T14:13:23
-K,Lake_Macquarie,2012,2022,done,,2771,7,12,328202,132858,42340,mangrove_lost,0.5,shared-boundary,49.886,49.876,0.005,2197056,aaa8db078c,a8108030b0,analysis,2046,2026-12-22T15:54:36
-V,Lower_Myall_River,2004,2017,done,,1985,7,11,239999,164783,35366,new_mangrove,0.5,shared-boundary,85.132,85.115,0.01,2690512,aaa8db078c,a8108030b0,analysis,102,2026-12-22T17:03:59
-D,Macleay_River,2010,2021,done,,6326,6,10,1447728,463033,137303,new_mangrove,0.5,shared-boundary,263.602,263.572,0.009,7551080,aaa8db078c,a8108030b0,analysis,734,2026-12-22T13:52:37
-P,Minnamurra_River,2010,2020,done,,1067,6,9,169109,62495,15187,mangrove_lost,0.5,shared-boundary,23.055,23.047,0.004,1033936,aaa8db078c,a8108030b0,analysis,68,2026-12-22T16:26:07
-T,Nullica_River,2004,2022,done,,115,6,8,24265,8482,6207,new_mangrove,0.5,shared-boundary,4.523,4.524,0.0,149672,aaa8db078c,a8108030b0,analysis,4,2026-12-22T16:43:17
-O,Port_Hacking,2008,2021,done,,873,6,10,101597,43948,16521,new_mangrove,0.5,shared-boundary,16.294,16.287,0.002,733456,aaa8db078c,a8108030b0,analysis,70,2026-12-22T16:24:59
-I,Port_Stephens,2004,2017,done,,16637,10,15,2737088,453300,125040,saltmarsh_to_mangrove,2.0,shared-boundary,1474.804,1472.513,0.948,7612352,aaa8db078c,a8108030b0,analysis,1857,2026-12-22T14:44:20
-Q,Shoalhaven_River,2010,2024,done,,5157,10,17,1027920,412199,106736,new_mangrove,0.5,shared-boundary,248.449,248.44,0.006,6726880,aaa8db078c,a8108030b0,analysis,687,2026-12-22T16:37:34
-E,South_West_Rocks_Creek,2010,2021,done,,431,7,10,105358,34768,8215,saltmarsh_lost,0.5,shared-boundary,21.518,21.517,0.001,578920,aaa8db078c,a8108030b0,analysis,45,2026-12-22T13:53:22
-G,Wallis_Lake,2002,2017,done,,5558,6,7,330701,245989,81720,new_mangrove,0.5,shared-boundary,342.846,342.838,0.007,4055776,aaa8db078c,a8108030b0,analysis,219,2026-12-22T14:10:24
+B,Arrawarra_Creek,2005,2011,done,,160,6,8,6175,4067,2156,new_mangrove,0.5,shared-boundary,1.836,1.832,0.002,79856,aaa8db078c,dfaf79c87b,analysis,2,2026-12-23T11:22:27
+M,Botany_Bay,2008,2019,done,,2979,11,16,450348,191741,58822,saltmarsh_to_mangrove,0.5,shared-boundary,83.41,83.413,0.01,3155008,aaa8db078c,dfaf79c87b,analysis,1001,2026-12-23T13:59:31
+U,Clarence_River,2010,2024,done,,13375,11,15,2271993,800395,272604,new_mangrove,0.5,shared-boundary (over budget),377.743,377.686,0.023,13105424,aaa8db078c,dfaf79c87b,analysis,1304,2026-12-23T14:45:05
+S,Clyde_River,2012,2023,done,,1775,11,15,358770,145485,64897,new_mangrove,0.5,shared-boundary,91.847,91.844,0.002,2388304,aaa8db078c,dfaf79c87b,analysis,278,2026-12-23T14:23:17
+A,Cudgera_Creek,2003,2022,done,,609,6,9,100231,36643,19904,new_mangrove,0.5,shared-boundary,15.22,15.219,0.001,610560,aaa8db078c,dfaf79c87b,analysis,11,2026-12-23T11:22:24
+R,Cullendulla_Creek,2012,2023,done,,292,9,11,59404,24234,7452,mixed_to_mangrove,0.5,shared-boundary,14.58,14.58,0.001,411168,aaa8db078c,dfaf79c87b,analysis,91,2026-12-23T14:18:39
+N,Georges_River,2008,2019,done,,2508,8,13,312022,125342,53744,new_mangrove,0.5,shared-boundary,41.08,41.076,0.009,2072736,aaa8db078c,dfaf79c87b,analysis,194,2026-12-23T14:02:44
+F,Hastings_River,2011,2021,done,,6917,11,15,1004488,387811,119390,mangrove_lost,0.5,shared-boundary,188.549,188.515,0.018,6369096,aaa8db078c,dfaf79c87b,analysis,796,2026-12-23T11:49:30
+L,Hawkesbury_River,2005,2023,done,,11593,9,12,1872267,727288,298323,new_mangrove,0.5,shared-boundary (over budget),329.449,329.437,0.015,11887888,aaa8db078c,dfaf79c87b,analysis,679,2026-12-23T13:42:49
+C,Hearns_Lake,2004,2011,done,,143,6,8,6190,4019,1310,saltmarsh_lost,0.5,shared-boundary,1.668,1.668,0.0,78728,aaa8db078c,dfaf79c87b,analysis,2,2026-12-23T11:22:29
+J,Hunter_River,2006,2022,done,,8588,6,9,2287669,418544,110787,new_mangrove,1.0,shared-boundary,674.138,673.927,0.119,6889984,aaa8db078c,dfaf79c87b,analysis,2139,2026-12-23T12:57:44
+H,Karuah_River,2004,2017,done,,6875,11,15,863927,567806,116334,new_mangrove,0.5,shared-boundary,394.744,394.733,0.015,9248152,aaa8db078c,dfaf79c87b,analysis,176,2026-12-23T11:55:57
+K,Lake_Macquarie,2012,2022,done,,2771,8,12,328202,132858,42352,mangrove_lost,0.5,shared-boundary,49.886,49.876,0.005,2198600,aaa8db078c,dfaf79c87b,analysis,2026,2026-12-23T13:31:30
+V,Lower_Myall_River,2004,2017,done,,1985,8,11,240016,164793,35360,new_mangrove,0.5,shared-boundary,85.132,85.116,0.01,2692216,aaa8db078c,dfaf79c87b,analysis,103,2026-12-23T14:46:49
+D,Macleay_River,2010,2021,done,,6326,7,10,1447728,463039,137276,new_mangrove,0.5,shared-boundary,263.602,263.572,0.009,7552720,aaa8db078c,dfaf79c87b,analysis,768,2026-12-23T11:35:17
+P,Minnamurra_River,2010,2020,done,,1067,6,9,169109,62496,15199,mangrove_lost,0.5,shared-boundary,23.055,23.047,0.004,1033952,aaa8db078c,dfaf79c87b,analysis,68,2026-12-23T14:05:04
+T,Nullica_River,2004,2022,done,,115,6,8,24265,8482,6207,new_mangrove,0.5,shared-boundary,4.523,4.524,0.0,149672,aaa8db078c,dfaf79c87b,analysis,4,2026-12-23T14:23:21
+O,Port_Hacking,2008,2021,done,,873,6,10,101597,43948,16521,new_mangrove,0.5,shared-boundary,16.294,16.287,0.002,733456,aaa8db078c,dfaf79c87b,analysis,71,2026-12-23T14:03:56
+I,Port_Stephens,2004,2017,done,,16637,11,15,2736864,941120,140778,new_mangrove,1.0,shared-boundary,1474.794,1474.486,0.241,15419112,aaa8db078c,dfaf79c87b,analysis,1568,2026-12-23T12:22:05
+Q,Shoalhaven_River,2010,2024,done,,5157,11,17,1027850,412172,106722,new_mangrove,0.5,shared-boundary,248.442,248.434,0.006,6727960,aaa8db078c,dfaf79c87b,analysis,724,2026-12-23T14:17:08
+E,South_West_Rocks_Creek,2010,2021,done,,431,8,10,105357,34767,8215,saltmarsh_lost,0.5,shared-boundary,21.52,21.519,0.001,580440,aaa8db078c,dfaf79c87b,analysis,56,2026-12-23T11:36:13
+G,Wallis_Lake,2002,2017,done,,5558,6,7,330698,245986,81717,new_mangrove,0.5,shared-boundary,342.845,342.837,0.007,4055728,aaa8db078c,dfaf79c87b,analysis,211,2026-12-23T11:53:01
