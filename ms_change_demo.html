@@ -45,6 +45,7 @@ main{padding:16px 22px 16px;display:grid;gap:16px;grid-template-columns:minmax(0
 #classes .row:hover{background:rgba(127,127,127,.08)}
 #classes .row[aria-pressed=true]{border-color:var(--ink);background:rgba(127,127,127,.12)}
 #classes .row .ha{font-variant-numeric:tabular-nums;color:var(--mute);font-size:13px}
+.hint{margin:-2px 0 8px;font-size:13.5px;color:var(--ink)}
 #classes .row.head{cursor:default;color:var(--mute);font-size:12px;padding-top:0}
 #classes .row.head:hover{background:none}
 .sw{width:24px;height:16px;border-radius:3px;display:inline-block}
@@ -85,6 +86,7 @@ main{padding:16px 22px 16px;display:grid;gap:16px;grid-template-columns:minmax(0
     <section class="card">
       <p id="habNote"></p>
       <h2>Change shown on the map</h2>
+      <p class="hint">Click a change class below to show it on the map. Only one class is shown at a time.</p>
       <div id="classes" role="group" aria-label="Change shown on the map"></div>
       <p class="sub2" id="clsNote"></p>
       <div class="ctl">
@@ -196,14 +198,14 @@ function swatch(c) {
 function drawClasses() {
   const P = present(), tot = P.reduce((a, c) => a + c.ha, 0);
   const row = (k, sw, lab, h) => `<div class="row" role="button" tabindex="0" data-k="${k}" aria-pressed="${st.show === k}"><span class="sw" style="${sw}"></span><span>${esc(lab)}</span><span class="ha">${h}</span></div>`;
-  $("classes").innerHTML = `<div class="row head"><span></span><span>Change class</span><span>Area</span></div>` +
-    P.map(c => row(c.k, swatch(c), c.l, ha(c.ha))).join("") +
-    row("off", "background:transparent;border:1px dashed var(--mute)", "No change layer", "");
+  $("classes").innerHTML = row("off", "background:transparent;border:1px dashed var(--mute)", "No change layer", "") +
+    `<div class="row head"><span></span><span>Change class</span><span>Area</span></div>` +
+    P.map(c => row(c.k, swatch(c), c.l, ha(c.ha))).join("");
   $("classes").querySelectorAll(".row[data-k]").forEach(el => {
     const go = () => setShow(el.dataset.k);
     el.onclick = go; el.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } };
   });
-  $("clsNote").textContent = st.show === "off" ? "" : `Total change ${ha(tot)}. Click a patch on the map for its transition and area.`;
+  $("clsNote").textContent = `Total change ${ha(tot)}.` + (st.show === "off" ? "" : " Click a patch on the map for its transition and area.");
 }
 function setShow(k) { st.show = k; drawClasses(); drawSankey(); renderChange(); }
 
@@ -407,7 +409,7 @@ $("hab").onchange = () => renderHabitat(false);
 $("sty").onchange = () => { drawClasses(); if (chgLayer && chgLayer.setStyle) chgLayer.setStyle(vecStyle); };
 $("est").onchange = () => {
   st.est = $("est").value;
-  if (st.show !== "off" && !present().some(c => c.k === st.show)) st.show = present()[0].k;
+  if (st.show !== "off" && !present().some(c => c.k === st.show)) st.show = "off";
   drawAll(true);
 };
 function drawAll(fit) { drawKpis(); drawClasses(); drawSankey(); renderHabitat(fit); renderChange(); }
@@ -433,7 +435,7 @@ function useSummary(text) {
 function start() {
   $("est").value = st.est;
   const P = present();
-  if (!st.show || (st.show !== "off" && !P.some(c => c.k === st.show))) st.show = (P.find(c => c.k === "saltmarsh_to_mangrove") || P[0]).k;
+  if (!st.show || (st.show !== "off" && !P.some(c => c.k === st.show))) st.show = "off";
   drawAll(true);
 }
 fetch(`${CHG}/change_summary.csv`, {cache: "no-cache"}).then(r => r.ok ? r.text() : Promise.reject()).then(useSummary).catch(() => false).finally(start);
